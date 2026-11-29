@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body {
+  width: 280px;
+  margin: 0;
+  color: #17212b;
+  background: #fff;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+main { padding: 16px; }
+h1 { margin: 0 0 14px; font-size: 17px; }
+label { display: block; margin-bottom: 6px; font-weight: 600; }
+select, button { width: 100%; min-height: 38px; border-radius: 6px; font: inherit; }
+select { padding: 6px 9px; border: 1px solid #a8b3bd; background: white; }
+button { margin-top: 10px; border: 0; color: white; background: #155eef; font-weight: 650; cursor: pointer; }
+button:focus-visible, select:focus-visible { outline: 3px solid #91b4ff; outline-offset: 2px; }
+#status { min-height: 20px; margin: 9px 0 0; color: #126b3a; }
+.hint { margin: 9px 0 0; color: #52616e; font-size: 12px; }

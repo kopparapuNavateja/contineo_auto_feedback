@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Contineo Feedback Helper",
+  "version": "1.0.0",
+  "description": "Save a rating and submit complete Contineo feedback forms.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://students.bmsce.contineo.in/*",
+    "https://students.bmsce.ac.in/*"
+  ],
+  "action": {
+    "default_title": "Feedback rating",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://students.bmsce.contineo.in/*",
+        "https://students.bmsce.ac.in/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

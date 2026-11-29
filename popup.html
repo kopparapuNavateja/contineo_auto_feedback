@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Feedback rating</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Feedback rating</h1>
+      <label for="rating">Rating to use</label>
+      <select id="rating">
+        <option value="">Choose a rating</option>
+        <option>Excellent</option>
+        <option>Very Good</option>
+        <option>Good</option>
+        <option>Fair</option>
+        <option>Poor</option>
+      </select>
+      <button id="save" type="button">Save rating</button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p class="hint">Run visits pending subjects one at a time in the same tab and submits complete forms using this rating. Unmatched forms stay unsent.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
