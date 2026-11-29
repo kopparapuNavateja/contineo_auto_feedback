@@ -1,6 +1,6 @@
 # Contineo Feedback Helper
 
-A Chrome and Brave extension for filling BMSCE Contineo lecturer feedback forms.
+A Chrome, Edge, and Brave extension for filling BMSCE Contineo lecturer feedback forms.
 
 ## What it does
 
@@ -13,7 +13,7 @@ A Chrome and Brave extension for filling BMSCE Contineo lecturer feedback forms.
 
 ## Requirements
 
-- Chrome or Brave on a desktop computer.
+- Chrome, Edge, or Brave on a desktop computer.
 - An active sign-in to your BMSCE Contineo account and an open feedback round.
 
 The extension does not collect or save your login password or CAPTCHA. Sign in and complete any CAPTCHA on Contineo yourself.
@@ -21,7 +21,7 @@ The extension does not collect or save your login password or CAPTCHA. Sign in a
 ## Install from this repository
 
 1. Download the repository as a ZIP using **Code → Download ZIP**, then extract it. You can also clone the repository with Git.
-2. In Chrome, open `chrome://extensions`. In Brave, open `brave://extensions`.
+2. In Chrome, open `chrome://extensions`. In Edge, open `edge://extensions`. In Brave, open `brave://extensions`.
 3. Turn on **Developer mode**.
 4. Select **Load unpacked** and choose the extracted extension folder containing `manifest.json`.
 
@@ -39,6 +39,8 @@ The batch stops rather than skipping a subject if the site returns to sign-in, a
 
 ## Privacy
 
-The selected rating and an in-progress batch queue are stored locally with Chrome extension storage. The extension reads the Contineo page to find pending forms and their answer controls. It does not store login credentials or send data to an extension-operated server. When you run it, your selected answers are submitted to Contineo.
+The selected rating and an in-progress batch queue are stored locally with browser extension storage. The extension reads the Contineo page to find pending forms and their answer controls. It does not store login credentials or send data to an extension-operated server. When you run it, your selected answers are submitted to Contineo.
+
+See the [privacy policy](privacy-policy.md) for details.
 
 Do not share passwords, CAPTCHA answers, session links, or screenshots containing student records in this repository.
